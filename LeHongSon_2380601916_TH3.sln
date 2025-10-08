@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeHongSon_2380601916_TH3", "LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3.csproj", "{3092CF86-5B25-4694-8D0E-D40DE39B3330}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2380601916_LeHongSon_TH3_bai3", "2380601916_LeHongSon_TH3_bai3\2380601916_LeHongSon_TH3_bai3.csproj", "{63C04D1E-138F-4659-ACE3-7BC7150B1158}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3092CF86-5B25-4694-8D0E-D40DE39B3330}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3092CF86-5B25-4694-8D0E-D40DE39B3330}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3092CF86-5B25-4694-8D0E-D40DE39B3330}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3092CF86-5B25-4694-8D0E-D40DE39B3330}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63C04D1E-138F-4659-ACE3-7BC7150B1158}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63C04D1E-138F-4659-ACE3-7BC7150B1158}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63C04D1E-138F-4659-ACE3-7BC7150B1158}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63C04D1E-138F-4659-ACE3-7BC7150B1158}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E4D5642-B228-4C93-A903-5FFE1C28D3A3}
+	EndGlobalSection
+EndGlobal

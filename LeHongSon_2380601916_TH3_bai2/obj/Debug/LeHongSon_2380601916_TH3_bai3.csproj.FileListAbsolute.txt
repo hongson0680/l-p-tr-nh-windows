@@ -1,0 +1,6 @@
+C:\Users\Administrator\source\repos\LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3_bai2\obj\Debug\LeHongSon_2380601916_TH3_bai3.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3_bai2\obj\Debug\LeHongSon_2380601916_TH3_bai2.Form1.resources
+C:\Users\Administrator\source\repos\LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3_bai2\obj\Debug\LeHongSon_2380601916_TH3_bai2.Properties.Resources.resources
+C:\Users\Administrator\source\repos\LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3_bai2\obj\Debug\LeHongSon_2380601916_TH3_bai2.themsinhvien.resources
+C:\Users\Administrator\source\repos\LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3_bai2\obj\Debug\LeHongSon_2380601916_TH3_bai3.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\LeHongSon_2380601916_TH3\LeHongSon_2380601916_TH3_bai2\obj\Debug\LeHongSon_2380601916_TH3_bai3.csproj.CoreCompileInputs.cache

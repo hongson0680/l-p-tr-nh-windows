@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3092CF86-5B25-4694-8D0E-D40DE39B3330}|LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj|c:\\users\\re-pl\\downloads\\lehongson_2380601916_th3\\lehongson_2380601916_th3\\lehongson_2380601916_th3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3092CF86-5B25-4694-8D0E-D40DE39B3330}|LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj|solutionrelative:lehongson_2380601916_th3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3092CF86-5B25-4694-8D0E-D40DE39B3330}|LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj|C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\lehongson_2380601916_th3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3092CF86-5B25-4694-8D0E-D40DE39B3330}|LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj|solutionrelative:lehongson_2380601916_th3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|LeHongSon_2380601916_TH3||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_lehongson_th3_bai3\\themsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|solutionrelative:2380601916_lehongson_th3_bai3\\themsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_lehongson_th3_bai3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|solutionrelative:2380601916_lehongson_th3_bai3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_lehongson_th3_bai3\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|solutionrelative:2380601916_lehongson_th3_bai3\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_lehongson_th3_bai3\\themsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C04D1E-138F-4659-ACE3-7BC7150B1158}|2380601916_LeHongSon_TH3_bai3\\2380601916_LeHongSon_TH3_bai3.csproj|solutionrelative:2380601916_lehongson_th3_bai3\\themsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\Form1.cs",
+              "RelativeDocumentMoniker": "LeHongSon_2380601916_TH3\\Form1.cs",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\Form1.cs",
+              "RelativeToolTip": "LeHongSon_2380601916_TH3\\Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:37:47.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\Form1.cs",
+              "RelativeDocumentMoniker": "LeHongSon_2380601916_TH3\\Form1.cs",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\Form1.cs [Design]",
+              "RelativeToolTip": "LeHongSon_2380601916_TH3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:37:44.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeHongSon_2380601916_TH3",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj",
+              "RelativeDocumentMoniker": "LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj",
+              "RelativeToolTip": "LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-08T12:37:38.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\SinhVien.cs",
+              "RelativeDocumentMoniker": "2380601916_LeHongSon_TH3_bai3\\SinhVien.cs",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\SinhVien.cs",
+              "RelativeToolTip": "2380601916_LeHongSon_TH3_bai3\\SinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:36:43.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThemSinhVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs",
+              "RelativeDocumentMoniker": "2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs [Design]",
+              "RelativeToolTip": "2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:36:43.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\Form1.cs",
+              "RelativeDocumentMoniker": "2380601916_LeHongSon_TH3_bai3\\Form1.cs",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\Form1.cs [Design]",
+              "RelativeToolTip": "2380601916_LeHongSon_TH3_bai3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:36:44.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ThemSinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs",
+              "RelativeDocumentMoniker": "2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs",
+              "ToolTip": "C:\\Users\\re-pl\\Downloads\\LeHongSon_2380601916_TH3\\LeHongSon_2380601916_TH3\\2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs",
+              "RelativeToolTip": "2380601916_LeHongSon_TH3_bai3\\ThemSinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:36:44.357Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 96,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
